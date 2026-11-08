@@ -1,0 +1,30 @@
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:34: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:58: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksConfig.java:331: error: incompatible types: Optional<Reference<Block>> cannot be converted to Block
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:50: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:61: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:15: error: CopyBlueprintRecipe is not abstract and does not override abstract method getSerializer() in CustomRecipe
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:54: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:79: error: method does not override or implement a method from a supertype
+  symbol:   method getCraftingRemainingItem()
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:106: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:16: error: method does not override or implement a method from a supertype
+  symbol:   method modelProvider()
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:28: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:31: error: cannot find symbol
+  symbol: method getClass()
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:16: error: method does not override or implement a method from a supertype
+  symbol:   method modelProvider()
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:28: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:46: error: cannot find symbol
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:45: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:39: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:33: error: WaterPumpEnvironmentGuiClient.Renderer is not abstract and does not override abstract method extractBackground(GuiGraphicsExtractor,int,int) in ClientComponentRenderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:35: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/feature/VeryHotItems.java:33: error: items has private access in Inventory
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:34: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:58: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:50: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:61: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:54: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:79: error: method does not override or implement a method from a supertype

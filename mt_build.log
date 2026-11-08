@@ -1,0 +1,971 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Enabling dist annotations on PMJ
+
+> Task :neoFormListLibraries UP-TO-DATE
+> Task :neoFormListTransformLibraries UP-TO-DATE
+> Task :cacheVersionManifest26.1.2 UP-TO-DATE
+> Task :cacheVersionExecutableClient26.1.2 UP-TO-DATE
+> Task :cacheVersionExecutableServer26.1.2 UP-TO-DATE
+> Task :neoFormSetup UP-TO-DATE
+> Task :neoFormDecompile UP-TO-DATE
+> Task :neoFormPatch UP-TO-DATE
+> Task :neoFormPatchUserDev UP-TO-DATE
+> Task :neoFormTransformSource UP-TO-DATE
+> Task :neoFormRecompile UP-TO-DATE
+> Task :supplyRawJarForneoFormJoined26.1.2-1 UP-TO-DATE
+> Task :selectRawArtifactNg_dummy_ng.net.neoforged_neoforge_26.1.2.126 UP-TO-DATE
+
+> Task :compileJava
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:6: error: cannot find symbol
+import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
+                                    ^
+  symbol:   class BlockEntityWithoutLevelRenderer
+  location: package net.minecraft.client.renderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:8: error: cannot find symbol
+import net.minecraft.client.renderer.block.BlockRenderDispatcher;
+                                          ^
+  symbol:   class BlockRenderDispatcher
+  location: package net.minecraft.client.renderer.block
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:9: error: cannot find symbol
+import net.minecraft.client.renderer.entity.ItemRenderer;
+                                           ^
+  symbol:   class ItemRenderer
+  location: package net.minecraft.client.renderer.entity
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:10: error: cannot find symbol
+import net.minecraft.client.resources.model.BakedModel;
+                                           ^
+  symbol:   class BakedModel
+  location: package net.minecraft.client.resources.model
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:11: error: cannot find symbol
+import net.minecraft.client.resources.model.ModelIdentifier;
+                                           ^
+  symbol:   class ModelIdentifier
+  location: package net.minecraft.client.resources.model
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:21: error: cannot find symbol
+public final class BlockOverlayingItemRenderer extends BlockEntityWithoutLevelRenderer
+                                                       ^
+  symbol: class BlockEntityWithoutLevelRenderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:23: error: cannot find symbol
+	private final ModelIdentifier                itemModelLocation;
+	              ^
+  symbol:   class ModelIdentifier
+  location: class BlockOverlayingItemRenderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:26: error: cannot find symbol
+	public BlockOverlayingItemRenderer(ModelIdentifier itemModelLocation, Function<ItemStack, Optional<Block>> blockFromItemStackGetter)
+	                                   ^
+  symbol:   class ModelIdentifier
+  location: class BlockOverlayingItemRenderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:12: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:98: error: cannot find symbol
+	public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand)
+	       ^
+  symbol:   class InteractionResultHolder
+  location: class MachineBlueprintItem
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:11: error: cannot find symbol
+import net.neoforged.neoforge.common.util.INBTSerializable;
+                                         ^
+  symbol:   class INBTSerializable
+  location: package net.neoforged.neoforge.common.util
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:16: error: cannot find symbol
+public final class BlueprintsLearned implements INBTSerializable<ListTag>
+                                                ^
+  symbol: class INBTSerializable
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:3: error: package net.neoforged.neoforge.client.model.generators does not exist
+import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
+                                                     ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:9: error: cannot find symbol
+public final class BlockModelsDatagenProvider extends BlockStateProvider
+                                                      ^
+  symbol: class BlockStateProvider
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:3: error: package net.neoforged.neoforge.client.model.generators does not exist
+import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
+                                                     ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:9: error: cannot find symbol
+public final class ItemModelsDatagenProvider extends ItemModelProvider
+                                                     ^
+  symbol: class ItemModelProvider
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:8: error: cannot find symbol
+import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
+                                    ^
+  symbol:   class BlockEntityWithoutLevelRenderer
+  location: package net.minecraft.client.renderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:11: error: cannot find symbol
+import net.minecraft.client.resources.model.ModelIdentifier;
+                                           ^
+  symbol:   class ModelIdentifier
+  location: package net.minecraft.client.resources.model
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:37: error: cannot find symbol
+	private static final ModelIdentifier RAW_ITEM_MODEL_LOCATION = ModelIdentifier.standalone(MITweaks.id("item/machine_blueprint_raw"));
+	                     ^
+  symbol:   class ModelIdentifier
+  location: class MITweaksClient
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:91: error: cannot find symbol
+	private static void onModifyBakingResult(ModelEvent.RegisterAdditional event)
+	                                                   ^
+  symbol:   class RegisterAdditional
+  location: class ModelEvent
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:5: error: cannot find symbol
+import aztech.modern_industrialization.client.screen.MIHandledScreen;
+                                                    ^
+  symbol:   class MIHandledScreen
+  location: package aztech.modern_industrialization.client.screen
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:18: error: cannot find symbol
+public abstract class MachineScreenIncludeCableTierInTitleMixin extends MIHandledScreen<MachineMenuClient>
+                                                                        ^
+  symbol: class MIHandledScreen
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:9: error: cannot find symbol
+import net.minecraft.world.item.crafting.SimpleCraftingRecipeSerializer;
+                                        ^
+  symbol:   class SimpleCraftingRecipeSerializer
+  location: package net.minecraft.world.item.crafting
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:29: error: cannot find symbol
+	public static final DeferredHolder<RecipeSerializer<?>, SimpleCraftingRecipeSerializer<CopyBlueprintRecipe>> COPY_BLUEPRINT_SERIALIZER = RECIPE_SERIALIZERS.register("copy_blueprint", () -> new SimpleCraftingRecipeSerializer<>(CopyBlueprintRecipe::new));
+	                                                        ^
+  symbol:   class SimpleCraftingRecipeSerializer
+  location: class MITweaksOtherRegistries
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:34: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:40: error: cannot find symbol
+		ItemRenderer renderer = Minecraft.getInstance().getItemRenderer();
+		^
+  symbol:   class ItemRenderer
+  location: class BlockOverlayingItemRenderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:40: error: cannot find symbol
+		ItemRenderer renderer = Minecraft.getInstance().getItemRenderer();
+		                                               ^
+  symbol:   method getItemRenderer()
+  location: class Minecraft
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:45: error: cannot find symbol
+		BakedModel model = renderer.getItemModelShaper().getModelManager().getModel(itemModelLocation);
+		^
+  symbol:   class BakedModel
+  location: class BlockOverlayingItemRenderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:58: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:116: error: cannot find symbol
+				return InteractionResultHolder.consume(stack);
+				       ^
+  symbol:   variable InteractionResultHolder
+  location: class MachineBlueprintItem
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:120: error: cannot find symbol
+				return InteractionResultHolder.fail(stack);
+				       ^
+  symbol:   variable InteractionResultHolder
+  location: class MachineBlueprintItem
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:123: error: cannot find symbol
+		return InteractionResultHolder.pass(stack);
+		       ^
+  symbol:   variable InteractionResultHolder
+  location: class MachineBlueprintItem
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:217: error: cannot find symbol
+		return Stream.concat(playerInventory.getNonEquipmentItems().stream(), playerInventory.offhand.stream())
+		                                                                                     ^
+  symbol:   variable offhand
+  location: variable playerInventory of type Inventory
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksConfig.java:311: error: incompatible types: List<Optional<Reference<Block>>> cannot be converted to List<Block>
+					.toList();
+					       ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksConfig.java:331: error: incompatible types: Optional<Reference<Block>> cannot be converted to Block
+			return BuiltInRegistries.BLOCK.get(machineIds.get(index));
+			                                  ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:50: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:61: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:69: error: cannot find symbol
+				machinesLearned.add(Identifier.parse(stringTag.getAsString()));
+				                                              ^
+  symbol:   method getAsString()
+  location: variable stringTag of type StringTag
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:15: error: CopyBlueprintRecipe is not abstract and does not override abstract method getSerializer() in CustomRecipe
+public final class CopyBlueprintRecipe extends CustomRecipe
+             ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:107: error: getSerializer() in CopyBlueprintRecipe cannot override getSerializer() in CustomRecipe
+	public RecipeSerializer<?> getSerializer()
+	                           ^
+  return type RecipeSerializer<?> is not compatible with RecipeSerializer<? extends CustomRecipe>
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:19: error: constructor CustomRecipe in class CustomRecipe cannot be applied to given types;
+		super(category);
+		^
+  required: no arguments
+  found:    CraftingBookCategory
+  reason: actual and formal argument lists differ in length
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:54: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:79: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:99: error: cannot find symbol
+				remaining.set(i, itemstack.getCraftingRemainingItem());
+				                          ^
+  symbol:   method getCraftingRemainingItem()
+  location: variable itemstack of type ItemStack
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:106: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:16: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:21: error: cannot find symbol
+			if(block.hasModelProvider())
+			        ^
+  symbol:   method hasModelProvider()
+  location: variable block of type BlockHolder<?>
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:23: error: cannot find symbol
+				block.modelProvider().accept(this);
+				     ^
+  symbol:   method modelProvider()
+  location: variable block of type BlockHolder<?>
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:28: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:31: error: cannot find symbol
+		return this.getClass().getSimpleName();
+		           ^
+  symbol: method getClass()
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:16: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:21: error: cannot find symbol
+			if(item.hasModelProvider())
+			       ^
+  symbol:   method hasModelProvider()
+  location: variable item of type ItemHolder
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:23: error: cannot find symbol
+				item.modelProvider().accept(this);
+				    ^
+  symbol:   method modelProvider()
+  location: variable item of type ItemHolder
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:28: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:31: error: cannot find symbol
+		return this.getClass().getSimpleName();
+		           ^
+  symbol: method getClass()
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/DatagenDelegatorClient.java:15: error: incompatible types: bad return type in method reference
+		add(event, BlockModelsDatagenProvider::new);
+		           ^
+    BlockModelsDatagenProvider cannot be converted to DataProvider
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/DatagenDelegatorClient.java:16: error: incompatible types: bad return type in method reference
+		add(event, ItemModelsDatagenProvider::new);
+		           ^
+    ItemModelsDatagenProvider cannot be converted to DataProvider
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/DatagenDelegatorClient.java:22: error: cannot find symbol
+		event.getGenerator().addProvider(event.includeClient(), providerCreator.apply(event));
+		                                      ^
+  symbol:   method includeClient()
+  location: variable event of type GatherDataEvent
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/server/DatagenDelegatorServer.java:27: error: cannot find symbol
+		event.getGenerator().addProvider(event.includeServer(), providerCreator.apply(event));
+		                                      ^
+  symbol:   method includeServer()
+  location: variable event of type GatherDataEvent
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/server/DatagenDelegatorServer.java:33: error: cannot find symbol
+				event.includeServer(),
+				     ^
+  symbol:   method includeServer()
+  location: variable event of type GatherDataEvent
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/server/tag/BlockTagDatagenProvider.java:18: error: cannot find symbol
+		super(event.getGenerator().getPackOutput(), event.getLookupProvider(), MITweaks.ID, event.getExistingFileHelper());
+		                                                                                         ^
+  symbol:   method getExistingFileHelper()
+  location: variable event of type GatherDataEvent
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datamap/WaterExplosive.java:15: error: floatRangeMinExclusiveWithMessage(float,float,Function<Float,String>) has private access in ExtraCodecs
+					ExtraCodecs.floatRangeMinExclusiveWithMessage(0, 200, (v) -> "Value must be within range [1;200]: " + v).fieldOf("strength").forGetter(WaterExplosive::strength),
+					           ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:37: error: cannot find symbol
+	private static final ModelIdentifier RAW_ITEM_MODEL_LOCATION = ModelIdentifier.standalone(MITweaks.id("item/machine_blueprint_raw"));
+	                                                               ^
+  symbol:   variable ModelIdentifier
+  location: class MITweaksClient
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:46: error: cannot find symbol
+							public BlockEntityWithoutLevelRenderer getCustomRenderer()
+							       ^
+  symbol: class BlockEntityWithoutLevelRenderer
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:45: error: method does not override or implement a method from a supertype
+							@Override
+							^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/compat/emi/MITweaksEmiPlugin.java:18: error: cannot find symbol
+		registry.getRecipeManager().getAllRecipesFor(RecipeType.CRAFTING).stream().map(RecipeHolder::value).forEach((recipe) ->
+		        ^
+  symbol:   method getRecipeManager()
+  location: variable registry of type EmiRegistry
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksItems.java:38: error: cannot find symbol
+	public static final ItemHolder<MachineBlueprintItem> MACHINE_BLUEPRINT = create("machine_blueprint", "Machine Blueprint", MachineBlueprintItem::new, MITweaksSortOrder.BLUEPRINTS).withModelBuilder(CommonModelBuilders::generated).register();
+	                                                                                                                                                                                  ^
+  symbol:   method withModelBuilder(CommonMode[...]rated)
+  location: class ItemHolder<MachineBlueprintItem>
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/DisplayEnergyConsumptionOnEnergyBarClientMixin.java:54: error: cannot find symbol
+		graphics.renderTooltip(font, List.copyOf(lines), visualTooltipComponent, mouseX, mouseY);
+		        ^
+  symbol:   method renderTooltip(Font,List<Component>,Optional<TooltipComponent>,int,int)
+  location: variable graphics of type GuiGraphicsExtractor
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:30: error: cannot find symbol
+			ExposeCableTierGuiClient exposeCableTier = menu.getComponent(ExposeCableTierGuiClient.class);
+			                                           ^
+  symbol:   variable menu
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:33: error: cannot find symbol
+				return MITweaks.text().machineMenuVoltagePrefix(exposeCableTier.getCableTier()).append(title);
+				                                                                                       ^
+  symbol:   variable title
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:36: error: cannot find symbol
+		return title;
+		       ^
+  symbol:   variable title
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:39: error: method does not override or implement a method from a supertype
+	@Override
+	^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:42: error: cannot find symbol
+		graphics.drawString(font, this.getTieredTitle(), titleLabelX, titleLabelY, 4210752, false);
+		                    ^
+  symbol:   variable font
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:42: error: cannot find symbol
+		graphics.drawString(font, this.getTieredTitle(), titleLabelX, titleLabelY, 4210752, false);
+		                                                 ^
+  symbol:   variable titleLabelX
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:42: error: cannot find symbol
+		graphics.drawString(font, this.getTieredTitle(), titleLabelX, titleLabelY, 4210752, false);
+		                                                              ^
+  symbol:   variable titleLabelY
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+		                    ^
+  symbol:   variable font
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+		                          ^
+  symbol:   variable playerInventoryTitle
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+		                                                ^
+  symbol:   variable inventoryLabelX
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+		                                                                 ^
+  symbol:   variable inventoryLabelY
+  location: class MachineScreenIncludeCableTierInTitleMixin
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/multiblock/tiered/TieredCraftingMultiblockBlockEntity.java:53: error: incompatible types: invalid method reference
+		this.registerGuiComponent(new ReiSlotLocking(crafter::lockRecipe, () -> operatingState != OperatingState.NOT_MATCHED));
+		                                             ^
+    incompatible types: ResourceKey<Recipe<?>> cannot be converted to Identifier
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/multiblock/tiered/ElectricTieredCraftingMultiblockBlockEntity.java:48: warning: [removal] standardMultiblockScreen(MultiblockMachineBlockEntity,ModularCrafterAccess<?>,IsActiveComponent) in CommonGuiComponents has been deprecated and marked for removal
+		this.registerGuiComponent(CommonGuiComponents.standardMultiblockScreen(this, crafter, isActive));
+		                                             ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/multiblock/tiered/SteamTieredCraftingMultiblockBlockEntity.java:34: warning: [removal] standardMultiblockScreen(MultiblockMachineBlockEntity,ModularCrafterAccess<?>,IsActiveComponent) in CommonGuiComponents has been deprecated and marked for removal
+		this.registerGuiComponent(CommonGuiComponents.standardMultiblockScreen(this, crafter, isActive));
+		                                             ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/EUTransformerBlockEntity.java:63: warning: [removal] canReceive() in IEnergyStorage has been deprecated and marked for removal
+			public boolean canReceive()
+			               ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/EUTransformerBlockEntity.java:57: warning: [removal] canExtract() in IEnergyStorage has been deprecated and marked for removal
+			public boolean canExtract()
+			               ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/EUTransformerBlockEntity.java:170: error: cannot find symbol
+			event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, bet, (be, direction) ->
+			                                      ^
+  symbol:   variable EnergyStorage
+  location: class Capabilities
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/FluxTransformerBlockEntity.java:64: warning: [removal] canReceive() in IEnergyStorage has been deprecated and marked for removal
+			public boolean canReceive()
+			               ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/FluxTransformerBlockEntity.java:58: warning: [removal] canExtract() in IEnergyStorage has been deprecated and marked for removal
+			public boolean canExtract()
+			               ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/FluxTransformerBlockEntity.java:97: error: incompatible types: bad return type in lambda expression
+		transferEnergy = new LongEnergyTransferCache(() -> extractable);
+		                                                   ^
+    ILongEnergyStorage cannot be converted to EnergyHandler
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/FluxTransformerBlockEntity.java:171: error: cannot find symbol
+			event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, bet, (be, direction) ->
+			                                      ^
+  symbol:   variable EnergyStorage
+  location: class Capabilities
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:33: error: WaterPumpEnvironmentGuiClient.Renderer is not abstract and does not override abstract method extractBackground(GuiGraphicsExtractor,int,int) in ClientComponentRenderer
+	private final class Renderer implements ClientComponentRenderer
+	              ^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:35: error: method does not override or implement a method from a supertype
+		@Override
+		^
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:42: error: no suitable method found for blit(Identifier,int,int,int,int,int,int)
+				guiGraphics.blit(MachineScreen.SLOT_ATLAS, px, py, 20, 58, 20, 20);
+				           ^
+    method GuiGraphicsExtractor.blit(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphicsExtractor.blit(RenderPipeline,Identifier,int,int,float,float,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphicsExtractor.blit(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphicsExtractor.blit(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphicsExtractor.blit(Identifier,int,int,int,int,float,float,float,float) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphicsExtractor.blit(GpuTextureView,GpuSampler,int,int,int,int,float,float,float,float) is not applicable
+      (actual and formal argument lists differ in length)
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:57: error: cannot find symbol
+					graphics.renderTooltip(font, lines, Optional.empty(), cursorX, cursorY);
+					        ^
+  symbol:   method renderTooltip(Font,List<Component>,Optional<Object>,int,int)
+  location: variable graphics of type GuiGraphicsExtractor
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/processcondition/EBFCoilProcessCondition.java:61: error: cannot find symbol
+		return BuiltInRegistries.BLOCK.get(coilTier.coilBlockId()).asItem().getDefaultInstance();
+		                                                          ^
+  symbol:   method asItem()
+  location: class Optional<Reference<Block>>
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/processcondition/VoltageProcessCondition.java:56: error: cannot find symbol
+		return BuiltInRegistries.BLOCK.get(id).asItem().getDefaultInstance();
+		                                      ^
+  symbol:   method asItem()
+  location: class Optional<Reference<Block>>
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/processcondition/MachineTierProcessCondition.java:94: error: cannot find symbol
+			return BuiltInRegistries.BLOCK.get(iconId).asItem().getDefaultInstance();
+			                                          ^
+  symbol:   method asItem()
+  location: class Optional<Reference<Block>>
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/processcondition/NearbyEntityProcessCondition.java:80: error: cannot find symbol
+		return SpawnEggItem.byId(entity).getDefaultInstance();
+		                                ^
+  symbol:   method getDefaultInstance()
+  location: class Optional<Holder<Item>>
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/feature/VeryHotItems.java:28: error: cannot find symbol
+		   player.isInWaterRainOrBubble() ||
+		         ^
+  symbol:   method isInWaterRainOrBubble()
+  location: variable player of type Player
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:29: error: cannot find symbol
+	public static final DeferredHolder<RecipeSerializer<?>, SimpleCraftingRecipeSerializer<CopyBlueprintRecipe>> COPY_BLUEPRINT_SERIALIZER = RECIPE_SERIALIZERS.register("copy_blueprint", () -> new SimpleCraftingRecipeSerializer<>(CopyBlueprintRecipe::new));
+	                                                                                                                                                                                                 ^
+  symbol:   class SimpleCraftingRecipeSerializer
+  location: class MITweaksOtherRegistries
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:65: error: no suitable method found for serializable(Blueprints[...]::new)
+			() -> AttachmentType.serializable(BlueprintsLearned::new)
+			                    ^
+    method AttachmentType.<T#1>serializable(Supplier<T#1>) is not applicable
+      (inference variable T#1 has incompatible bounds
+        upper bounds: ValueIOSerializable
+        lower bounds: BlueprintsLearned)
+    method AttachmentType.<T#2>serializable(Function<IAttachmentHolder,T#2>) is not applicable
+      (cannot infer type-variable(s) T#2
+        (argument mismatch; invalid constructor reference
+          constructor BlueprintsLearned in class BlueprintsLearned cannot be applied to given types
+            required: no arguments
+            found:    IAttachmentHolder
+            reason: actual and formal argument lists differ in length))
+  where T#1,T#2 are type-variables:
+    T#1 extends ValueIOSerializable declared in method <T#1>serializable(Supplier<T#1>)
+    T#2 extends ValueIOSerializable declared in method <T#2>serializable(Function<IAttachmentHolder,T#2>)
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+94 errors
+6 warnings
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///root/home/forks/port-scaffolds/mi-tweaks/work/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:19: error: constructor CustomRecipe in class CustomRecipe cannot be applied to given types;
+  		super(category);
+  		^
+    required: no arguments
+    found:    CraftingBookCategory
+    reason: actual and formal argument lists differ in length
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:42: error: no suitable method found for blit(Identifier,int,int,int,int,int,int)
+  				guiGraphics.blit(MachineScreen.SLOT_ATLAS, px, py, 20, 58, 20, 20);
+  				           ^
+      method GuiGraphicsExtractor.blit(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GuiGraphicsExtractor.blit(RenderPipeline,Identifier,int,int,float,float,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GuiGraphicsExtractor.blit(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GuiGraphicsExtractor.blit(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GuiGraphicsExtractor.blit(Identifier,int,int,int,int,float,float,float,float) is not applicable
+        (actual and formal argument lists differ in length)
+      method GuiGraphicsExtractor.blit(GpuTextureView,GpuSampler,int,int,int,int,float,float,float,float) is not applicable
+        (actual and formal argument lists differ in length)
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:65: error: no suitable method found for serializable(Blueprints[...]::new)
+  			() -> AttachmentType.serializable(BlueprintsLearned::new)
+  			                    ^
+      method AttachmentType.<T#1>serializable(Supplier<T#1>) is not applicable
+        (inference variable T#1 has incompatible bounds
+          upper bounds: ValueIOSerializable
+          lower bounds: BlueprintsLearned)
+      method AttachmentType.<T#2>serializable(Function<IAttachmentHolder,T#2>) is not applicable
+        (cannot infer type-variable(s) T#2
+          (argument mismatch; invalid constructor reference
+            constructor BlueprintsLearned in class BlueprintsLearned cannot be applied to given types
+              required: no arguments
+              found:    IAttachmentHolder
+              reason: actual and formal argument lists differ in length))
+    where T#1,T#2 are type-variables:
+      T#1 extends ValueIOSerializable declared in method <T#1>serializable(Supplier<T#1>)
+      T#2 extends ValueIOSerializable declared in method <T#2>serializable(Function<IAttachmentHolder,T#2>)
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:6: error: cannot find symbol
+  import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
+                                      ^
+    symbol:   class BlockEntityWithoutLevelRenderer
+    location: package net.minecraft.client.renderer
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:8: error: cannot find symbol
+  import net.minecraft.client.renderer.block.BlockRenderDispatcher;
+                                            ^
+    symbol:   class BlockRenderDispatcher
+    location: package net.minecraft.client.renderer.block
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:9: error: cannot find symbol
+  import net.minecraft.client.renderer.entity.ItemRenderer;
+                                             ^
+    symbol:   class ItemRenderer
+    location: package net.minecraft.client.renderer.entity
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:10: error: cannot find symbol
+  import net.minecraft.client.resources.model.BakedModel;
+                                             ^
+    symbol:   class BakedModel
+    location: package net.minecraft.client.resources.model
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:11: error: cannot find symbol
+  import net.minecraft.client.resources.model.ModelIdentifier;
+                                             ^
+    symbol:   class ModelIdentifier
+    location: package net.minecraft.client.resources.model
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:23: error: cannot find symbol
+  	private final ModelIdentifier                itemModelLocation;
+  	              ^
+    symbol:   class ModelIdentifier
+    location: class BlockOverlayingItemRenderer
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:26: error: cannot find symbol
+  	public BlockOverlayingItemRenderer(ModelIdentifier itemModelLocation, Function<ItemStack, Optional<Block>> blockFromItemStackGetter)
+  	                                   ^
+    symbol:   class ModelIdentifier
+    location: class BlockOverlayingItemRenderer
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:12: error: cannot find symbol
+  import net.minecraft.world.InteractionResultHolder;
+                            ^
+    symbol:   class InteractionResultHolder
+    location: package net.minecraft.world
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:98: error: cannot find symbol
+  	public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand)
+  	       ^
+    symbol:   class InteractionResultHolder
+    location: class MachineBlueprintItem
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:11: error: cannot find symbol
+  import net.neoforged.neoforge.common.util.INBTSerializable;
+                                           ^
+    symbol:   class INBTSerializable
+    location: package net.neoforged.neoforge.common.util
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:8: error: cannot find symbol
+  import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
+                                      ^
+    symbol:   class BlockEntityWithoutLevelRenderer
+    location: package net.minecraft.client.renderer
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:11: error: cannot find symbol
+  import net.minecraft.client.resources.model.ModelIdentifier;
+                                             ^
+    symbol:   class ModelIdentifier
+    location: package net.minecraft.client.resources.model
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:37: error: cannot find symbol
+  	private static final ModelIdentifier RAW_ITEM_MODEL_LOCATION = ModelIdentifier.standalone(MITweaks.id("item/machine_blueprint_raw"));
+  	                     ^
+    symbol:   class ModelIdentifier
+    location: class MITweaksClient
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:91: error: cannot find symbol
+  	private static void onModifyBakingResult(ModelEvent.RegisterAdditional event)
+  	                                                   ^
+    symbol:   class RegisterAdditional
+    location: class ModelEvent
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:5: error: cannot find symbol
+  import aztech.modern_industrialization.client.screen.MIHandledScreen;
+                                                      ^
+    symbol:   class MIHandledScreen
+    location: package aztech.modern_industrialization.client.screen
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:9: error: cannot find symbol
+  import net.minecraft.world.item.crafting.SimpleCraftingRecipeSerializer;
+                                          ^
+    symbol:   class SimpleCraftingRecipeSerializer
+    location: package net.minecraft.world.item.crafting
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:29: error: cannot find symbol
+  	public static final DeferredHolder<RecipeSerializer<?>, SimpleCraftingRecipeSerializer<CopyBlueprintRecipe>> COPY_BLUEPRINT_SERIALIZER = RECIPE_SERIALIZERS.register("copy_blueprint", () -> new SimpleCraftingRecipeSerializer<>(CopyBlueprintRecipe::new));
+  	                                                        ^
+    symbol:   class SimpleCraftingRecipeSerializer
+    location: class MITweaksOtherRegistries
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:40: error: cannot find symbol
+  		ItemRenderer renderer = Minecraft.getInstance().getItemRenderer();
+  		^
+    symbol:   class ItemRenderer
+    location: class BlockOverlayingItemRenderer
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:45: error: cannot find symbol
+  		BakedModel model = renderer.getItemModelShaper().getModelManager().getModel(itemModelLocation);
+  		^
+    symbol:   class BakedModel
+    location: class BlockOverlayingItemRenderer
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:116: error: cannot find symbol
+  				return InteractionResultHolder.consume(stack);
+  				       ^
+    symbol:   variable InteractionResultHolder
+    location: class MachineBlueprintItem
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:120: error: cannot find symbol
+  				return InteractionResultHolder.fail(stack);
+  				       ^
+    symbol:   variable InteractionResultHolder
+    location: class MachineBlueprintItem
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:123: error: cannot find symbol
+  		return InteractionResultHolder.pass(stack);
+  		       ^
+    symbol:   variable InteractionResultHolder
+    location: class MachineBlueprintItem
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:217: error: cannot find symbol
+  		return Stream.concat(playerInventory.getNonEquipmentItems().stream(), playerInventory.offhand.stream())
+  		                                                                                     ^
+    symbol:   variable offhand
+    location: variable playerInventory of type Inventory
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:37: error: cannot find symbol
+  	private static final ModelIdentifier RAW_ITEM_MODEL_LOCATION = ModelIdentifier.standalone(MITweaks.id("item/machine_blueprint_raw"));
+  	                                                               ^
+    symbol:   variable ModelIdentifier
+    location: class MITweaksClient
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:30: error: cannot find symbol
+  			ExposeCableTierGuiClient exposeCableTier = menu.getComponent(ExposeCableTierGuiClient.class);
+  			                                           ^
+    symbol:   variable menu
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:33: error: cannot find symbol
+  				return MITweaks.text().machineMenuVoltagePrefix(exposeCableTier.getCableTier()).append(title);
+  				                                                                                       ^
+    symbol:   variable title
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:36: error: cannot find symbol
+  		return title;
+  		       ^
+    symbol:   variable title
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:42: error: cannot find symbol
+  		graphics.drawString(font, this.getTieredTitle(), titleLabelX, titleLabelY, 4210752, false);
+  		                    ^
+    symbol:   variable font
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:42: error: cannot find symbol
+  		graphics.drawString(font, this.getTieredTitle(), titleLabelX, titleLabelY, 4210752, false);
+  		                                                 ^
+    symbol:   variable titleLabelX
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:42: error: cannot find symbol
+  		graphics.drawString(font, this.getTieredTitle(), titleLabelX, titleLabelY, 4210752, false);
+  		                                                              ^
+    symbol:   variable titleLabelY
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+  		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+  		                    ^
+    symbol:   variable font
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+  		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+  		                          ^
+    symbol:   variable playerInventoryTitle
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+  		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+  		                                                ^
+    symbol:   variable inventoryLabelX
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+  		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+  		                                                                 ^
+    symbol:   variable inventoryLabelY
+    location: class MachineScreenIncludeCableTierInTitleMixin
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/EUTransformerBlockEntity.java:170: error: cannot find symbol
+  			event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, bet, (be, direction) ->
+  			                                      ^
+    symbol:   variable EnergyStorage
+    location: class Capabilities
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/FluxTransformerBlockEntity.java:171: error: cannot find symbol
+  			event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, bet, (be, direction) ->
+  			                                      ^
+    symbol:   variable EnergyStorage
+    location: class Capabilities
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:29: error: cannot find symbol
+  	public static final DeferredHolder<RecipeSerializer<?>, SimpleCraftingRecipeSerializer<CopyBlueprintRecipe>> COPY_BLUEPRINT_SERIALIZER = RECIPE_SERIALIZERS.register("copy_blueprint", () -> new SimpleCraftingRecipeSerializer<>(CopyBlueprintRecipe::new));
+  	                                                                                                                                                                                                 ^
+    symbol:   class SimpleCraftingRecipeSerializer
+    location: class MITweaksOtherRegistries
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datamap/WaterExplosive.java:15: error: floatRangeMinExclusiveWithMessage(float,float,Function<Float,String>) has private access in ExtraCodecs
+  					ExtraCodecs.floatRangeMinExclusiveWithMessage(0, 200, (v) -> "Value must be within range [1;200]: " + v).fieldOf("strength").forGetter(WaterExplosive::strength),
+  					           ^
+  Note: Recompile with -Xlint:unchecked for details.
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:34: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/MachineBlueprintItem.java:58: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:50: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:61: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:54: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:79: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:106: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:16: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:28: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:16: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:28: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:45: error: method does not override or implement a method from a supertype
+  							@Override
+  							^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:39: error: method does not override or implement a method from a supertype
+  	@Override
+  	^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:35: error: method does not override or implement a method from a supertype
+  		@Override
+  		^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/multiblock/tiered/ElectricTieredCraftingMultiblockBlockEntity.java:48: warning: [removal] standardMultiblockScreen(MultiblockMachineBlockEntity,ModularCrafterAccess<?>,IsActiveComponent) in CommonGuiComponents has been deprecated and marked for removal
+  		this.registerGuiComponent(CommonGuiComponents.standardMultiblockScreen(this, crafter, isActive));
+  		                                             ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/multiblock/tiered/SteamTieredCraftingMultiblockBlockEntity.java:34: warning: [removal] standardMultiblockScreen(MultiblockMachineBlockEntity,ModularCrafterAccess<?>,IsActiveComponent) in CommonGuiComponents has been deprecated and marked for removal
+  		this.registerGuiComponent(CommonGuiComponents.standardMultiblockScreen(this, crafter, isActive));
+  		                                             ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/EUTransformerBlockEntity.java:63: warning: [removal] canReceive() in IEnergyStorage has been deprecated and marked for removal
+  			public boolean canReceive()
+  			               ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/EUTransformerBlockEntity.java:57: warning: [removal] canExtract() in IEnergyStorage has been deprecated and marked for removal
+  			public boolean canExtract()
+  			               ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/FluxTransformerBlockEntity.java:64: warning: [removal] canReceive() in IEnergyStorage has been deprecated and marked for removal
+  			public boolean canReceive()
+  			               ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/FluxTransformerBlockEntity.java:58: warning: [removal] canExtract() in IEnergyStorage has been deprecated and marked for removal
+  			public boolean canExtract()
+  			               ^
+  Note: Some input files use unchecked or unsafe operations.
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:40: error: cannot find symbol
+  		ItemRenderer renderer = Minecraft.getInstance().getItemRenderer();
+  		                                               ^
+    symbol:   method getItemRenderer()
+    location: class Minecraft
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:69: error: cannot find symbol
+  				machinesLearned.add(Identifier.parse(stringTag.getAsString()));
+  				                                              ^
+    symbol:   method getAsString()
+    location: variable stringTag of type StringTag
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:99: error: cannot find symbol
+  				remaining.set(i, itemstack.getCraftingRemainingItem());
+  				                          ^
+    symbol:   method getCraftingRemainingItem()
+    location: variable itemstack of type ItemStack
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:21: error: cannot find symbol
+  			if(block.hasModelProvider())
+  			        ^
+    symbol:   method hasModelProvider()
+    location: variable block of type BlockHolder<?>
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:23: error: cannot find symbol
+  				block.modelProvider().accept(this);
+  				     ^
+    symbol:   method modelProvider()
+    location: variable block of type BlockHolder<?>
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:21: error: cannot find symbol
+  			if(item.hasModelProvider())
+  			       ^
+    symbol:   method hasModelProvider()
+    location: variable item of type ItemHolder
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:23: error: cannot find symbol
+  				item.modelProvider().accept(this);
+  				    ^
+    symbol:   method modelProvider()
+    location: variable item of type ItemHolder
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/DatagenDelegatorClient.java:22: error: cannot find symbol
+  		event.getGenerator().addProvider(event.includeClient(), providerCreator.apply(event));
+  		                                      ^
+    symbol:   method includeClient()
+    location: variable event of type GatherDataEvent
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/server/DatagenDelegatorServer.java:27: error: cannot find symbol
+  		event.getGenerator().addProvider(event.includeServer(), providerCreator.apply(event));
+  		                                      ^
+    symbol:   method includeServer()
+    location: variable event of type GatherDataEvent
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/server/DatagenDelegatorServer.java:33: error: cannot find symbol
+  				event.includeServer(),
+  				     ^
+    symbol:   method includeServer()
+    location: variable event of type GatherDataEvent
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/server/tag/BlockTagDatagenProvider.java:18: error: cannot find symbol
+  		super(event.getGenerator().getPackOutput(), event.getLookupProvider(), MITweaks.ID, event.getExistingFileHelper());
+  		                                                                                         ^
+    symbol:   method getExistingFileHelper()
+    location: variable event of type GatherDataEvent
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/compat/emi/MITweaksEmiPlugin.java:18: error: cannot find symbol
+  		registry.getRecipeManager().getAllRecipesFor(RecipeType.CRAFTING).stream().map(RecipeHolder::value).forEach((recipe) ->
+  		        ^
+    symbol:   method getRecipeManager()
+    location: variable registry of type EmiRegistry
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksItems.java:38: error: cannot find symbol
+  	public static final ItemHolder<MachineBlueprintItem> MACHINE_BLUEPRINT = create("machine_blueprint", "Machine Blueprint", MachineBlueprintItem::new, MITweaksSortOrder.BLUEPRINTS).withModelBuilder(CommonModelBuilders::generated).register();
+  	                                                                                                                                                                                  ^
+    symbol:   method withModelBuilder(CommonMode[...]rated)
+    location: class ItemHolder<MachineBlueprintItem>
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/DisplayEnergyConsumptionOnEnergyBarClientMixin.java:54: error: cannot find symbol
+  		graphics.renderTooltip(font, List.copyOf(lines), visualTooltipComponent, mouseX, mouseY);
+  		        ^
+    symbol:   method renderTooltip(Font,List<Component>,Optional<TooltipComponent>,int,int)
+    location: variable graphics of type GuiGraphicsExtractor
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:57: error: cannot find symbol
+  					graphics.renderTooltip(font, lines, Optional.empty(), cursorX, cursorY);
+  					        ^
+    symbol:   method renderTooltip(Font,List<Component>,Optional<Object>,int,int)
+    location: variable graphics of type GuiGraphicsExtractor
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/processcondition/EBFCoilProcessCondition.java:61: error: cannot find symbol
+  		return BuiltInRegistries.BLOCK.get(coilTier.coilBlockId()).asItem().getDefaultInstance();
+  		                                                          ^
+    symbol:   method asItem()
+    location: class Optional<Reference<Block>>
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/processcondition/VoltageProcessCondition.java:56: error: cannot find symbol
+  		return BuiltInRegistries.BLOCK.get(id).asItem().getDefaultInstance();
+  		                                      ^
+    symbol:   method asItem()
+    location: class Optional<Reference<Block>>
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/processcondition/MachineTierProcessCondition.java:94: error: cannot find symbol
+  			return BuiltInRegistries.BLOCK.get(iconId).asItem().getDefaultInstance();
+  			                                          ^
+    symbol:   method asItem()
+    location: class Optional<Reference<Block>>
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/processcondition/NearbyEntityProcessCondition.java:80: error: cannot find symbol
+  		return SpawnEggItem.byId(entity).getDefaultInstance();
+  		                                ^
+    symbol:   method getDefaultInstance()
+    location: class Optional<Holder<Item>>
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/feature/VeryHotItems.java:28: error: cannot find symbol
+  		   player.isInWaterRainOrBubble() ||
+  		         ^
+    symbol:   method isInWaterRainOrBubble()
+    location: variable player of type Player
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:31: error: cannot find symbol
+  		return this.getClass().getSimpleName();
+  		           ^
+    symbol: method getClass()
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:31: error: cannot find symbol
+  		return this.getClass().getSimpleName();
+  		           ^
+    symbol: method getClass()
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:107: error: getSerializer() in CopyBlueprintRecipe cannot override getSerializer() in CustomRecipe
+  	public RecipeSerializer<?> getSerializer()
+  	                           ^
+    return type RecipeSerializer<?> is not compatible with RecipeSerializer<? extends CustomRecipe>
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:15: error: CopyBlueprintRecipe is not abstract and does not override abstract method getSerializer() in CustomRecipe
+  public final class CopyBlueprintRecipe extends CustomRecipe
+               ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/guicomponent/waterpumpenvironment/WaterPumpEnvironmentGuiClient.java:33: error: WaterPumpEnvironmentGuiClient.Renderer is not abstract and does not override abstract method extractBackground(GuiGraphicsExtractor,int,int) in ClientComponentRenderer
+  	private final class Renderer implements ClientComponentRenderer
+  	              ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksConfig.java:311: error: incompatible types: List<Optional<Reference<Block>>> cannot be converted to List<Block>
+  					.toList();
+  					       ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksConfig.java:331: error: incompatible types: Optional<Reference<Block>> cannot be converted to Block
+  			return BuiltInRegistries.BLOCK.get(machineIds.get(index));
+  			                                  ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/DatagenDelegatorClient.java:15: error: incompatible types: bad return type in method reference
+  		add(event, BlockModelsDatagenProvider::new);
+  		           ^
+      BlockModelsDatagenProvider cannot be converted to DataProvider
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/DatagenDelegatorClient.java:16: error: incompatible types: bad return type in method reference
+  		add(event, ItemModelsDatagenProvider::new);
+  		           ^
+      ItemModelsDatagenProvider cannot be converted to DataProvider
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/multiblock/tiered/TieredCraftingMultiblockBlockEntity.java:53: error: incompatible types: invalid method reference
+  		this.registerGuiComponent(new ReiSlotLocking(crafter::lockRecipe, () -> operatingState != OperatingState.NOT_MATCHED));
+  		                                             ^
+      incompatible types: ResourceKey<Recipe<?>> cannot be converted to Identifier
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/machine/blockentity/FluxTransformerBlockEntity.java:97: error: incompatible types: bad return type in lambda expression
+  		transferEnergy = new LongEnergyTransferCache(() -> extractable);
+  		                                                   ^
+      ILongEnergyStorage cannot be converted to EnergyHandler
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:21: error: cannot find symbol
+  public final class BlockOverlayingItemRenderer extends BlockEntityWithoutLevelRenderer
+                                                         ^
+    symbol: class BlockEntityWithoutLevelRenderer
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:16: error: cannot find symbol
+  public final class BlueprintsLearned implements INBTSerializable<ListTag>
+                                                  ^
+    symbol: class INBTSerializable
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:9: error: cannot find symbol
+  public final class BlockModelsDatagenProvider extends BlockStateProvider
+                                                        ^
+    symbol: class BlockStateProvider
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:9: error: cannot find symbol
+  public final class ItemModelsDatagenProvider extends ItemModelProvider
+                                                       ^
+    symbol: class ItemModelProvider
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:18: error: cannot find symbol
+  public abstract class MachineScreenIncludeCableTierInTitleMixin extends MIHandledScreen<MachineMenuClient>
+                                                                          ^
+    symbol: class MIHandledScreen
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:46: error: cannot find symbol
+  							public BlockEntityWithoutLevelRenderer getCustomRenderer()
+  							       ^
+    symbol: class BlockEntityWithoutLevelRenderer
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/BlockModelsDatagenProvider.java:3: error: package net.neoforged.neoforge.client.model.generators does not exist
+  import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
+                                                       ^
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/datagen/client/provider/models/ItemModelsDatagenProvider.java:3: error: package net.neoforged.neoforge.client.model.generators does not exist
+  import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
+                                                       ^
+  94 errors
+  6 warnings
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 21s
+14 actionable tasks: 1 executed, 13 up-to-date

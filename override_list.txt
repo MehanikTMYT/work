@@ -1,0 +1,15 @@
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:50: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:50: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:61: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:61: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/BlueprintsLearned.java:69: error: cannot find symbol
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:106: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:106: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:107: error: getSerializer() in CopyBlueprintRecipe cannot override getSerializer() in CustomRecipe
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:15: error: CopyBlueprintRecipe is not abstract and does not override abstract method getSerializer() in CustomRecipe
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:15: error: CopyBlueprintRecipe is not abstract and does not override abstract method getSerializer() in CustomRecipe
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:54: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:54: error: method does not override or implement a method from a supertype
+  /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:79: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:79: error: method does not override or implement a method from a supertype
+/root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/blueprint/CopyBlueprintRecipe.java:99: error: cannot find symbol

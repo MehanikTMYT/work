@@ -1,0 +1,45 @@
+package net.swedz.mi_tweaks.mixin.client;
+
+import aztech.modern_industrialization.client.machines.gui.MachineMenuClient;
+import aztech.modern_industrialization.client.machines.gui.MachineScreen;
+import aztech.modern_industrialization.client.screen.MIHandledScreen;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.entity.player.Inventory;
+import net.swedz.mi_tweaks.MITweaks;
+import net.swedz.mi_tweaks.machine.guicomponent.exposecabletier.ExposeCableTierGuiClient;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
+
+@Mixin(
+		value = MachineScreen.class,
+		remap = false
+)
+public abstract class MachineScreenIncludeCableTierInTitleMixin extends MIHandledScreen<MachineMenuClient>
+{
+	public MachineScreenIncludeCableTierInTitleMixin(MachineMenuClient handler, Inventory inventory, Component title)
+	{
+		super(handler, inventory, title);
+	}
+	
+	@Unique
+	private Component getTieredTitle()
+	{
+		if(MITweaks.config().tweaks().displayMachineVoltage())
+		{
+			ExposeCableTierGuiClient exposeCableTier = menu.getComponent(ExposeCableTierGuiClient.class);
+			if(exposeCableTier != null)
+			{
+				return MITweaks.text().machineMenuVoltagePrefix(exposeCableTier.getCableTier()).append(title);
+			}
+		}
+		return title;
+	}
+	
+	@Override
+	protected void renderLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY)
+	{
+		graphics.drawString(font, this.getTieredTitle(), titleLabelX, titleLabelY, 4210752, false);
+		graphics.drawString(font, playerInventoryTitle, inventoryLabelX, inventoryLabelY, 4210752, false);
+	}
+}

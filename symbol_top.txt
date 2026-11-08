@@ -1,0 +1,15 @@
+      4 /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+      4   /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:43: error: cannot find symbol
+      3 /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:42: error: cannot find symbol
+      3   /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:42: error: cannot find symbol
+      2 /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:29: error: cannot find symbol
+      2   /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksOtherRegistries.java:29: error: cannot find symbol
+      2 /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:37: error: cannot find symbol
+      2   /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/MITweaksClient.java:37: error: cannot find symbol
+      2 /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:40: error: cannot find symbol
+      2   /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/item/renderer/BlockOverlayingItemRenderer.java:40: error: cannot find symbol
+      1 /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:5: error: cannot find symbol
+      1   /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:5: error: cannot find symbol
+      1 /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:36: error: cannot find symbol
+      1   /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:36: error: cannot find symbol
+      1 /root/home/forks/port-scaffolds/mi-tweaks/work/src/main/java/net/swedz/mi_tweaks/mixin/client/MachineScreenIncludeCableTierInTitleMixin.java:33: error: cannot find symbol
